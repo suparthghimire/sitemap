@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# generated crawl data (large; regenerate in CI before build)
+/generated/site-manifest.json
+/public/sitemap.xml
+/public/sitemaps/

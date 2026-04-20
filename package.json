@@ -4,7 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "generate:site": "node scripts/generate-site.mjs",
     "build": "next build",
+    "build:with-site": "npm run generate:site && next build",
     "start": "next start",
     "lint": "eslint"
   },
